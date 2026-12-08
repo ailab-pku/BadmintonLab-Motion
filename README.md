@@ -70,23 +70,15 @@ Use `--video` with `play.py` to record a rollout. The training script also suppo
 
 ## Demo
 
-The T1 policy and retargeting previews below use optimized animated GIFs generated from the MP4 clips.
+Click either T1 demo GIF to open the original MP4.
 
-### Trained T1 policies
+### Simulation
 
-These are the three currently released policy demonstrations. Click a GIF to open the original MP4.
+[![T1 badminton skills in simulation](./demo/t1/demo.gif)](./demo/t1/demo.mp4)
 
-<table>
-<tr>
-<td align="center"><a href="./demo/t1/clear.mp4"><img src="./demo/t1/clear.gif" width="640" alt="T1 Clear"></a><br><sub><a href="./demo/t1/clear.mp4">T1 Clear</a></sub></td>
-</tr>
-<tr>
-<td align="center"><a href="./demo/t1/drop.mp4"><img src="./demo/t1/drop.gif" width="640" alt="T1 Drop"></a><br><sub><a href="./demo/t1/drop.mp4">T1 Drop</a></sub></td>
-</tr>
-<tr>
-<td align="center"><a href="./demo/t1/lift.mp4"><img src="./demo/t1/lift.gif" width="640" alt="T1 Lift"></a><br><sub><a href="./demo/t1/lift.mp4">T1 Lift</a></sub></td>
-</tr>
-</table>
+### Real-World Deployment
+
+[![T1 badminton skills on the physical robot](./demo/t1/deploy.gif)](./demo/t1/deploy.mp4)
 
 ### Retargeted reference motions
 
